@@ -3,7 +3,7 @@ import { useAuth } from "../context/AuthContext";
 // import Header from "./Header";
 
 function RootLayout() {
-  const { logout, user, login } = useAuth();
+  const { logout, user } = useAuth();
   const navigate = useNavigate();
 
   const handleLogin = () => {

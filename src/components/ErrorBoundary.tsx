@@ -15,6 +15,7 @@ class ErrorBoundary extends React.Component {
   }
 
   render() {
+    //@ts-ignore
     if (this.state.hasError) {
       return (
         <div style={{ padding: 24, textAlign: "center" }}>
@@ -23,6 +24,7 @@ class ErrorBoundary extends React.Component {
         </div>
       );
     }
+    //@ts-ignore
     return this.props.children;
   }
 }

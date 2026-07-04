@@ -1,5 +1,4 @@
-import React, { useEffect, useState } from "react";
-import { useAuth } from "../context/AuthContext";
+import { useEffect, useState } from "react";
 import api from "../api/axios";
 import { Link, useNavigate } from "react-router-dom";
 import SessionCard from "../components/SessionCard";
@@ -7,7 +6,6 @@ import Navbar from "../components/Navbar";
 import SkeletonCard from "../components/SkeletonCard";
 
 const History = () => {
-  const { user } = useAuth();
   const [sessions, setSessions] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");

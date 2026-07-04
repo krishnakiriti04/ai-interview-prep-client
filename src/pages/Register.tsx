@@ -1,12 +1,6 @@
 import { useState } from "react";
 import { useAuth } from "../context/AuthContext";
-import {
-  useNavigate,
-  Link,
-  useParams,
-  useLocation,
-  useSearchParams,
-} from "react-router-dom";
+import { useNavigate, Link, useSearchParams } from "react-router-dom";
 import api from "../api/axios";
 import Navbar from "../components/Navbar";
 

@@ -1,8 +1,6 @@
-// src/pages/Session.jsx
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import api from "../api/axios";
-import { useAuth } from "../context/AuthContext";
 import Navbar from "../components/Navbar";
 
 const DIFFICULTY_COLORS = {
@@ -13,7 +11,6 @@ const DIFFICULTY_COLORS = {
 
 export default function Session() {
   const { id } = useParams();
-  const { user } = useAuth();
   const [session, setSession] = useState(null);
   const [expanded, setExpanded] = useState({});
   const [loading, setLoading] = useState(true);
